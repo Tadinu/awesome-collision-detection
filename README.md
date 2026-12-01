@@ -16,41 +16,43 @@ A curated list of collision detection libraries, algorithms, papers, and related
 * [Star History](#star-history)
 * [License](#license)
 
-> **Legend**: 🟢 commit within 1 yr · 🟡 commit within 3 yr · 💀 archived · ⭐ GitHub stars as of 2026-10-12. Software entries are ordered by stars; inactive entries (archived, or no commits for 3+ years) are folded at the end of each category.
+> **Legend**: 🟢 commit within 1 yr · 🟡 commit within 3 yr · 💀 archived. Software entries are ordered by stars; inactive entries (archived, or no commits for 3+ years) are folded at the end of each category.
 
 ## [Libraries](#contents)
 
 _Collision detection, distance query, and proximity query libraries. See also [Comparisons](COMPARISONS.md)._
 
-* 🟢 [MuJoCo](https://mujoco.org/) - Physics simulator with contact, collision, and distance queries for robotics and control. [⭐ 15.6k](https://github.com/google-deepmind/mujoco)
-* 🟢 [Bullet](http://bulletphysics.org) - Real-time physics SDK with collision detection for games, robotics, and simulation. [⭐ 14.8k](https://github.com/bulletphysics/bullet3)
-* 🟢 [Box2D](https://box2d.org) - 2D physics engine with collision, distance, ray cast, and shape cast queries. [⭐ 10.4k](https://github.com/erincatto/box2d)
-* 🟢 tinyc2 - Single-header 2D collision detection library for primitive shapes. [⭐ 5.1k](https://github.com/RandyGaul/tinyheaders)
-* 🟢 [PhysX](https://nvidia-omniverse.github.io/PhysX/) - NVIDIA physics SDK with scene queries, contact generation, and collision detection. [⭐ 4.8k](https://github.com/NVIDIA-Omniverse/PhysX)
-* 🟡 [ReactPhysics3d](https://www.reactphysics3d.com/) - C++ 3D physics engine with rigid body collision detection. [⭐ 1.8k](https://github.com/DanielChappuis/reactphysics3d)
-* 🟢 [FCL](https://github.com/flexible-collision-library/fcl) - Flexible Collision Library for collision, distance, and continuous collision queries. [⭐ 1.8k](https://github.com/flexible-collision-library/fcl)
-* 🟢 [Parry](https://github.com/dimforge/parry) - Rust collision detection and geometric query library from Dimforge. [⭐ 879](https://github.com/dimforge/parry)
-* 🟢 [coal (HPP-FCL)](https://github.com/coal-library/coal) - Collision detection and distance query library derived from HPP-FCL. [⭐ 650](https://github.com/coal-library/coal)
-* 🟢 [python-fcl](https://github.com/BerkeleyAutomation/python-fcl) - Python bindings for FCL collision, distance, and continuous collision queries. [⭐ 271](https://github.com/BerkeleyAutomation/python-fcl)
-* 🟢 [pytorch_volumetric](https://github.com/UM-ARM-Lab/pytorch_volumetric) - PyTorch utilities for volumetric signed distance fields and differentiable collision queries. [⭐ 250](https://github.com/UM-ARM-Lab/pytorch_volumetric)
-* 🟢 [OpenGJK](https://www.mattiamontanari.com/opengjk/) - GJK-based minimum distance library with bindings for multiple languages. [⭐ 206](https://github.com/MattiaMontanari/openGJK)
-* 🟢 [Tight-Inclusion](https://continuous-collision-detection.github.io/tight_inclusion/) - Conservative continuous collision detection library with minimum separation support. [⭐ 161](https://github.com/Continuous-Collision-Detection/Tight-Inclusion)
-* 🟢 [Kraft](https://github.com/BeRo1985/kraft) - Object Pascal physics engine with discrete and optional continuous collision detection. [⭐ 132](https://github.com/BeRo1985/kraft)
-* [ODE](https://ode.org/) - Open Dynamics Engine with rigid body simulation and collision detection. [[bitbucket](https://bitbucket.org/odedevs/ode)]
+* 🟢 [MuJoCo](https://mujoco.org) - Physics simulator with contact, collision, and distance queries for robotics and control. [<img src="https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat-square&color=yellow">](https://github.com/google-deepmind/mujoco)
+* 🟢 [Bullet](http://bulletphysics.org) - Real-time physics SDK with collision detection for games, robotics, and simulation. [<img src="https://img.shields.io/github/stars/bulletphysics/bullet3?style=flat-square&color=yellow">](https://github.com/bulletphysics/bullet3)
+* 🟢 [Box2D](https://box2d.org) - 2D physics engine with collision, distance, ray cast, and shape cast queries. [<img src="https://img.shields.io/github/stars/erincatto/box2d?style=flat-square&color=yellow">](https://github.com/erincatto/box2d)
+* 🟢 [tinyc2](https://github.com/RandyGaul/tinyheaders) - Single-header 2D collision detection library for primitive shapes. <img src="https://img.shields.io/github/stars/RandyGaul/tinyheaders?style=flat-square&color=yellow">
+* 🟢 [PhysX](https://nvidia-omniverse.github.io/PhysX/) - NVIDIA physics SDK with scene queries, contact generation, and collision detection. [<img src="https://img.shields.io/github/stars/NVIDIA-Omniverse/PhysX?style=flat-square&color=yellow">](https://github.com/NVIDIA-Omniverse/PhysX)
+* 🟡 [ReactPhysics3d](https://www.reactphysics3d.com/) - C++ 3D physics engine with rigid body collision detection. [<img src="https://img.shields.io/github/stars/DanielChappuis/reactphysics3d?style=flat-square&color=yellow">](https://github.com/DanielChappuis/reactphysics3d)
+* 🟢 [FCL](https://github.com/flexible-collision-library/fcl) - Flexible Collision Library for collision, distance, and continuous collision queries. <img src="https://img.shields.io/github/stars/flexible-collision-library/fcl?style=flat-square&color=yellow">
+* 🟢 [Parry](https://github.com/dimforge/parry) - Rust collision detection and geometric query library from Dimforge. <img src="https://img.shields.io/github/stars/dimforge/parry?style=flat-square&color=yellow">
+* 🟢 [coal (HPP-FCL)](https://github.com/coal-library/coal) - Collision detection and distance query library derived from HPP-FCL. <img src="https://img.shields.io/github/stars/coal-library/coal?style=flat-square&color=yellow">
+  * 🟢 [coal (GVSRobotics)](https://github.com/GVSRobotics/coal) - Fork of the Coal Collision Library with Contact Derivatives. <img src="https://img.shields.io/github/stars/GVSRobotics/coal?style=flat-square&color=yellow">
+* 🟢 [python-fcl](https://github.com/BerkeleyAutomation/python-fcl) - Python bindings for FCL collision, distance, and continuous collision queries. [<img src="https://img.shields.io/github/stars/BerkeleyAutomation/python-fcl?style=flat-square&color=yellow">](https://github.com/BerkeleyAutomation/python-fcl)
+* 🟢 [pytorch_volumetric](https://github.com/UM-ARM-Lab/pytorch_volumetric) - PyTorch utilities for volumetric signed distance fields and differentiable collision queries. [<img src="https://img.shields.io/github/stars/UM-ARM-Lab/pytorch_volumetric?style=flat-square&color=yellow">](https://github.com/UM-ARM-Lab/pytorch_volumetric)
+* 🟢 [OpenGJK](https://www.mattiamontanari.com/opengjk/) - GJK-based minimum distance library with bindings for multiple languages. [<img src="https://img.shields.io/github/stars/MattiaMontanari/openGJK?style=flat-square&color=yellow">](https://github.com/MattiaMontanari/openGJK)
+* 🟢 [Tight-Inclusion](https://continuous-collision-detection.github.io/tight_inclusion/) - Conservative continuous collision detection library with minimum separation support. [<img src="https://img.shields.io/github/stars/Continuous-Collision-Detection/Tight-Inclusion?style=flat-square&color=yellow">](https://github.com/Continuous-Collision-Detection/Tight-Inclusion)
+* 🟢 [Kraft](https://github.com/BeRo1985/kraft) - Object Pascal physics engine with discrete and optional continuous collision detection. <img src="https://img.shields.io/github/stars/BeRo1985/kraft?style=flat-square&color=yellow">
+* [ODE](https://ode.org) - Open Dynamics Engine with rigid body simulation and collision detection. [[bitbucket](https://bitbucket.org/odedevs/ode)]
+* 🟢 [iDCOL](https://gvsrobotics.github.io/iDCOL) - Implicit Differentiable Collision Detection [<img src="https://img.shields.io/github/stars/GVSRobotics/iDCOL?style=flat-square&color=yellow">](https://github.com/GVSRobotics/iDCOL)
 
 > Some libraries, such as ODE and Bullet, are physics engines that can also be used as collision detection libraries.
 
 <details>
 <summary>Inactive (12): archived or no commits for 3+ years</summary>
 
-* 💀 qu3e - Lightweight 3D rigid body physics engine with collision detection. [⭐ 993](https://github.com/RandyGaul/qu3e) · last commit 2021
-* [ncollide](http://ncollide.org/) - Rust collision detection library for 2D and 3D geometric queries. [⭐ 925](https://github.com/sebcrozet/ncollide) · last commit 2022
-* [libccd](https://github.com/danfis/libccd) - Small C library for collision detection between convex shapes using GJK and EPA. [⭐ 652](https://github.com/danfis/libccd) · last commit 2018
-* [BEPUphysics 1](http://www.bepuphysics.com/) - Pure C# physics engine with broadphase and narrowphase collision detection. [⭐ 434](https://github.com/bepu/bepuphysics1) · last commit 2021
-* collision-rs - Rust collision detection library with broadphase and narrowphase queries. [⭐ 129](https://github.com/rustgd/collision-rs) · last commit 2021
-* [CCD-Wrapper](https://github.com/Continuous-Collision-Detection/CCD-Wrapper) - Wrapper and benchmark for continuous collision detection algorithms. [⭐ 61](https://github.com/Continuous-Collision-Detection/CCD-Wrapper) · last commit 2022
-* [JitterPhysics](https://github.com/mattleibow/jitterphysics) - C# rigid body physics engine with collision detection support. [⭐ 47](https://github.com/mattleibow/jitterphysics) · last commit 2021
-* OZCollide - Legacy collision detection library. [⭐ 4](https://github.com/jslee02/OZCollide) · last commit 2017
+* 💀 qu3e - Lightweight 3D rigid body physics engine with collision detection. [<img src="https://img.shields.io/github/stars/RandyGaul/qu3e?style=flat-square&color=yellow">](https://github.com/RandyGaul/qu3e) · last commit 2021
+* [ncollide](http://ncollide.org/) - Rust collision detection library for 2D and 3D geometric queries. [<img src="https://img.shields.io/github/stars/sebcrozet/ncollide?style=flat-square&color=yellow">](https://github.com/sebcrozet/ncollide) · last commit 2022
+* [libccd](https://github.com/danfis/libccd) - Small C library for collision detection between convex shapes using GJK and EPA. [<img src="https://img.shields.io/github/stars/danfis/libccd?style=flat-square&color=yellow">](https://github.com/danfis/libccd) · last commit 2018
+* [BEPUphysics 1](http://www.bepuphysics.com/) - Pure C# physics engine with broadphase and narrowphase collision detection. [<img src="https://img.shields.io/github/stars/bepu/bepuphysics1?style=flat-square&color=yellow">](https://github.com/bepu/bepuphysics1) · last commit 2021
+* collision-rs - Rust collision detection library with broadphase and narrowphase queries. [<img src="https://img.shields.io/github/stars/rustgd/collision-rs?style=flat-square&color=yellow">](https://github.com/rustgd/collision-rs) · last commit 2021
+* [CCD-Wrapper](https://github.com/Continuous-Collision-Detection/CCD-Wrapper) - Wrapper and benchmark for continuous collision detection algorithms. [<img src="https://img.shields.io/github/stars/Continuous-Collision-Detection/CCD-Wrapper?style=flat-square&color=yellow">](https://github.com/Continuous-Collision-Detection/CCD-Wrapper) · last commit 2022
+* [JitterPhysics](https://github.com/mattleibow/jitterphysics) - C# rigid body physics engine with collision detection support. [<img src="https://img.shields.io/github/stars/mattleibow/jitterphysics?style=flat-square&color=yellow">](https://github.com/mattleibow/jitterphysics) · last commit 2021
+* [OZCollide](https://github.com/jslee02/OZCollide) - Legacy collision detection library. <img src="https://img.shields.io/github/stars/jslee02/OZCollide?style=flat-square&color=yellow"> · last commit 2017
 * [ColDet](https://sourceforge.net/projects/coldet/) - 3D Collision Detection.
 * [GIMPACT](https://gimpact.sourceforge.net/) - Tools for geometry processing and collision detection.
 * [OPCODE](http://www.codercorner.com/Opcode.htm) - Optimized Collision Detection.
@@ -62,14 +64,17 @@ _Collision detection, distance query, and proximity query libraries. See also [C
 
 _Geometry processing libraries useful for collision-ready meshes and convex approximations._
 
-* 🟢 [libigl](https://libigl.github.io/) - A simple C++ geometry processing library. [⭐ 5.1k](https://github.com/libigl/libigl)
-* 🟢 [CoACD](https://colin97.github.io/CoACD/) - Approximate convex decomposition for collision-aware mesh approximation. [⭐ 1.2k](https://github.com/SarahWeiii/CoACD)
-* 🟢 cinolib - A generic programming header only C++ library for processing polygonal and polyhedral meshes. [⭐ 1.1k](https://github.com/mlivesu/cinolib)
+* 🟢 [CGAL](https://www.cgal.org) - The Computational Geometry Algorithms Library with Approximate Convex Decomposition, Continuous Collision/Intersection Detection. [<img src="https://img.shields.io/github/stars/cgal/cgal?style=flat-square&color=yellow">](https://github.com/cgal/cgal)
+* 🟢 [libigl](https://libigl.github.io/) - A simple C++ geometry processing library. [<img src="https://img.shields.io/github/stars/libigl/libigl?style=flat-square&color=yellow">](https://github.com/libigl/libigl)
+* 🟢 [CoACD](https://colin97.github.io/CoACD/) - Approximate convex decomposition for collision-aware mesh approximation. [<img src="https://img.shields.io/github/stars/SarahWeiii/CoACD?style=flat-square&color=yellow">](https://github.com/SarahWeiii/CoACD)
+* 🟢 [cinolib](https://github.com/mlivesu/cinolib) - A generic programming header only C++ library for processing polygonal and polyhedral meshes. <img src="https://img.shields.io/github/stars/mlivesu/cinolib?style=flat-square&color=yellow">
+* 🟢 [GeometricTools](https://www.geometrictools.com) - A collection of C++ source code for computing in the fields of mathematics, geometry, graphics, image analysis and physics [<img src="https://img.shields.io/github/stars/davideberly/GeometricTools?style=flat-square&color=yellow">](https://github.com/davideberly/GeometricTools)
+* 🟢 [MeshLib](https://meshlib.io) - 3D geometry processing SDK: fast mesh boolean, mesh repair, decimation, remeshing, offset, point cloud triangulation and ICP registration. C++ with Python, C#, C and JavaScript bindings [<img src="https://img.shields.io/github/stars/MeshInspector/MeshLib?style=flat-square&color=yellow">](https://github.com/MeshInspector/MeshLib)
 
 <details>
 <summary>Inactive (1): archived or no commits for 3+ years</summary>
 
-* [bounding-mesh](http://www.boundingmesh.com/) - Implementation of the bounding mesh and bounding convex decomposition algorithms for single-sided mesh approximation. [⭐ 351](https://github.com/gaschler/bounding-mesh) · last commit 2019
+* [bounding-mesh](http://www.boundingmesh.com/) - Implementation of the bounding mesh and bounding convex decomposition algorithms for single-sided mesh approximation. [<img src="https://img.shields.io/github/stars/gaschler/bounding-mesh?style=flat-square&color=yellow">](https://github.com/gaschler/bounding-mesh) · last commit 2019
 
 </details>
 
@@ -86,6 +91,7 @@ _Research papers on collision detection, distance and proximity queries, and sup
 #### Differentiable Collision Detection
 
 * Differentiable Collision Detection: a Randomized Smoothing Approach (2022), Montaut et al. [[pdf](https://hal.archives-ouvertes.fr/hal-03780482v2/document), [code](https://github.com/coal-library/coal)]
+* 🟢 [iDCOL](https://gvsrobotics.github.io/iDCOL) - Implicit Differentiable Collision Detection [<img src="https://img.shields.io/github/stars/GVSRobotics/iDCOL?style=flat-square&color=yellow">](https://github.com/GVSRobotics/iDCOL)
 
 #### Triangle-triangle Test
 
@@ -140,7 +146,7 @@ _Research papers on collision detection, distance and proximity queries, and sup
 
 _Books on collision detection algorithms and their implementation._
 
-* Real-Time Collision Detection, CRC Press 2004 ([amazon](https://www.amazon.com/Real-Time-Collision-Detection-Interactive-Technology/dp/1558607323/ref=sr_1_1?s=books&ie=UTF8&qid=1463804277&sr=1-1&keywords=real+time+collision+detection))
+* [Real-Time Collision Detection, CRC Press 2004](https://realtimecollisiondetection.net) ([amazon](https://www.amazon.com/Real-Time-Collision-Detection-Interactive-Technology/dp/1558607323/ref=sr_1_1?s=books&ie=UTF8&qid=1463804277&sr=1-1&keywords=real+time+collision+detection))
 * Collision Detection in Interactive 3D Environments, CRC Press 2003 ([amazon](https://www.amazon.com/Collision-Detection-Interactive-Environments-Technology/dp/155860801X))
 
 ## [Articles](#contents)
@@ -179,7 +185,8 @@ _Articles, talks, tutorials, and blog posts about collision detection and relate
 
 _Related curated lists and collections._
 
-* 🟢 [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - This is a list of various libraries and software for robotics. It's also attempting to provide some comparisons for selected libraries and software. [⭐ 3.1k](https://github.com/jslee02/awesome-robotics-libraries)
+* 🟢 [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - This is a list of various libraries and software for robotics. It's also attempting to provide some comparisons for selected libraries and software. <img src="https://img.shields.io/github/stars/jslee02/awesome-robotics-libraries?style=flat-square&color=yellow">
+* 🟢 [Awesome Manipulation](https://github.com/curieuxjy/Awesome_Manipulation) - This is a list of various libraries and software for robotic manipulation, including ones for Collision. <img src="https://img.shields.io/github/stars/curieuxjy/Awesome_Manipulation?style=flat-square&color=yellow">
 
 ## [Contributing](#contents)
 
